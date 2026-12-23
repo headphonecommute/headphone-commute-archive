@@ -76,7 +76,7 @@ Please keep the files unaltered, and keep `LICENSE.md` with them. If you rebuild
 
 - The public GitHub repository, <https://github.com/headphonecommute/headphone-commute-archive>, and its website, <https://headphonecommute.github.io/headphone-commute-archive/>
 - Release ZIP files attached to that repository: <https://github.com/headphonecommute/headphone-commute-archive/releases>
-- The Internet Archive (archive.org): deposit in preparation; its address will be added here
+- The Internet Archive: <https://archive.org/details/headphone-commute-text-archive>
 
  The exact addresses are also listed in `README.md`. No single service can guarantee permanent availability, which is why the archive is kept in several independent places and why private copies matter.
 

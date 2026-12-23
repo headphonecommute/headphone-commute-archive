@@ -7,6 +7,7 @@ The archive contains the publication's reviews, interviews, studio features, lab
 - **Read on the web:** <https://headphonecommute.github.io/headphone-commute-archive/>
 - **Read on GitHub:** open any file in [`archive/`](archive/). GitHub displays the Markdown as formatted text.
 - **Download everything:** the [latest release](https://github.com/headphonecommute/headphone-commute-archive/releases/latest) has the complete archive as a ZIP. You can also use *Code → Download ZIP*, or `git clone`.
+- **Second copy:** the [Internet Archive](https://archive.org/details/headphone-commute-text-archive) keeps each version in its own folder.
 
 ## What's in this repository
 

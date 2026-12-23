@@ -33,7 +33,7 @@ The full description of each format is in `docs/SCHEMA.md` in the repository.
 
 ## Download, verify and mirror
 
-The complete archive is a [public repository](https://github.com/headphonecommute/headphone-commute-archive): the Markdown files, the catalogue, the conversion tools, this website's source and the documentation. Downloading it gives you everything; nothing else is needed to read the articles. Each version is also published as a [downloadable ZIP](https://github.com/headphonecommute/headphone-commute-archive/releases/latest).
+The complete archive is a [public repository](https://github.com/headphonecommute/headphone-commute-archive): the Markdown files, the catalogue, the conversion tools, this website's source and the documentation. Downloading it gives you everything; nothing else is needed to read the articles. Each version is also published as a [downloadable ZIP](https://github.com/headphonecommute/headphone-commute-archive/releases/latest), and a second copy is kept at the [Internet Archive](https://archive.org/details/headphone-commute-text-archive).
 
 To check that a copy is complete and unaltered, run this in the archive folder on any Linux or macOS computer:
 
