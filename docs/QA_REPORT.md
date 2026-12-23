@@ -1,18 +1,18 @@
 # Quality assurance report
 
-Source: the publication's database export of 2026-10-31. This report is regenerated after every full conversion.
+Source: the publication's database export of 2026-12-20. This report is regenerated after every full conversion.
 
 ## Summary
 
 | | Count |
 |---|---|
-| Published posts and pages read from the source | 3173 |
-| Archived (Markdown files written) | 2174 |
-| Excluded by scope rules (listed in `data/exclusions.json`) | 999 |
+| Published posts and pages read from the source | 3176 |
+| Archived (Markdown files written) | 2176 |
+| Excluded by scope rules (listed in `data/exclusions.json`) | 1000 |
 | Conversion failures | 0 |
 | Duplicate IDs | 0 |
-| Words archived | 1,696,539 |
-| Date range | 2008-01-01 to 2026-10-04 |
+| Words archived | 1,698,142 |
+| Date range | 2008-01-01 to 2026-11-25 |
 
 No article is dropped silently: every published item is either archived or listed with its reason.
 
@@ -21,7 +21,7 @@ No article is dropped silently: every published item is either archived or liste
 | Reason | Count |
 |---|---|
 | page not selected for the archive | 350 |
-| category excluded: Mixes | 330 |
+| category excluded: Mixes | 331 |
 | category excluded: Out Today | 75 |
 | premiere with little text | 22 |
 | category excluded: Best of 2011 | 19 |
@@ -52,12 +52,12 @@ accounts for every word of the stored article.
 |---|---|---|
 | Player shortcodes removed (Bandcamp, SoundCloud, Mixcloud, audio…) | 1286 | 826 |
 | Embedded video/player links removed | 406 | 379 |
-| Images, iframes, icons, dividers and link lists removed | 8298 | 2174 |
+| Images, iframes, icons, dividers and link lists removed | 8309 | 2176 |
 | Non-editorial labels removed with those elements (e.g. “Bandcamp Tidal Spotify”) | 523 | 510 |
 | Image captions removed with their images | 164 | 82 |
 | Links left empty after their image was removed | 62 | 17 |
 | MySpace links kept as text without the link | 63 | 28 |
-| Links to other archived articles made relative | 1506 | 682 |
+| Links to other archived articles made relative | 1507 | 683 |
 | Links to headphonecommute.com pages outside the archive kept as text | 1404 | 643 |
 | Layout tables flattened into paragraphs | 107 | 86 |
 | Titles with hidden HTML comments cleaned | 232 | 232 |
@@ -94,7 +94,7 @@ automatically if the stored source text changes:
 - `pytest tests` validates every file: front matter, unique IDs, UTF-8, no leftover markup, internal
   links resolve, catalogue matches the files, and every checksum matches.
 - Two clean rebuilds from the same export produce byte-identical files (`SHA256SUMS` unchanged).
-- Last test run: 52 passed, 2 skipped in 7.96s
+- Last test run: 52 passed, 2 skipped in 7.87s
 - A 32-article sample (earliest and latest posts, long and short reviews, interviews, essays, layout
   tables, heavy embeds, imports from earlier platforms) was compared side by side with the source and
   approved by the publisher before the full conversion.

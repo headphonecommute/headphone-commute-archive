@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "archive_version": "2026-10-31",
+  "archive_version": "2026-12-20",
   "generated_from": {
-    "exported": "2026-10-31T04:51:53Z",
+    "exported": "2026-12-20T09:42:56Z",
     "kind": "database export"
   },
   "counts": {
-    "documents": 2174,
-    "posts": 2173,
+    "documents": 2176,
+    "posts": 2175,
     "pages": 1,
-    "excluded": 999,
-    "files": 2177
+    "excluded": 1000,
+    "files": 2179
   },
   "checksum_algorithm": "sha256",
   "files": {
@@ -2187,9 +2187,11 @@
     "archive/2026/76606-benoit-pioulard-noyaux.md": "04961b3a9586e741d5184cf012e3ec1d28fab8a284dd864cadf9471fc3febcb1",
     "archive/2026/76633-benoit-pioulard-stanza-iv.md": "83dafbee2ca15f7bb625c2b948d555f8379ea98ef54f70f592cac7640c2991cb",
     "archive/2026/76667-interview-with-asc.md": "277c521621440228da5a2d2538108aeccfdd179fe5ec1de0581d9ae7fa13e9f9",
-    "data/exclusions.json": "9e4a6dac2bc754ce30f81c068f4b82ef85506c9b2d10a49a10ae9e10f50c1b11",
-    "data/index.json": "93c3140d7fb4322eeb2397a66d11e1ba48ca2c3a2c86f84885a20a6cf606a2d7",
-    "data/statistics.json": "7612ff9d484ce39e0f487e932460f48f781445fb974b30686a418ca3b86eac9b",
+    "archive/2026/78108-featured-artist-arovane.md": "9f0908d0d6efbf796571b5698fdab189cd631a77b3ca6b38b86cfc7d5e711ccd",
+    "archive/2026/78136-conversations-with-arovane.md": "6c5fece2151df2b151b0d17bd50b66de33397670c4b75734d766decba8ca8df2",
+    "data/exclusions.json": "99b5a94fa23f6b6c8d725d0642d42687c3ae1bea2753494695f0759efc479f50",
+    "data/index.json": "799024fb0d04dc028070e9ae7d0030b3b8bac7802ad13fc9d88dfe15e73aa692",
+    "data/statistics.json": "a68eec557aabf4bc1e03a1214fde8d07db9400199da3af3c820c0004b2d56adf",
     "pages/32716-mike-lazarev-dislodged.md": "f7bc2968f9632865f924b4fdc11e490896d731d80e5afc6a0c804a526dab474d"
   }
 }
